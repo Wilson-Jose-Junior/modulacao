@@ -1,0 +1,6 @@
+importar default NAO USA {  }
+
+vantagens: Só pode  ter 1 por arquivo e
+voce pode importar com qualquer nome
+
+importar
